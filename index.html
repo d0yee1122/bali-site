@@ -1,0 +1,58 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SĀRA Bali · 모션 시안 04</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#302d22;background:#f6f2e9;font:15px Arial,'Malgun Gothic',sans-serif;word-break:keep-all}a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer}button{background:none;border:none}header,footer,.bar,.row{display:flex;align-items:center;justify-content:space-between}header{height:96px;padding:0 5%;border-bottom:1px solid #ffffff45;position:relative;font-size:14px}nav{display:flex;gap:32px}.logo{font:32px Georgia;letter-spacing:5px;text-align:center}.logo small{display:block;font:10px Arial;letter-spacing:6px;margin-top:4px}header .logo{position:absolute;left:50%;transform:translateX(-50%)}
+#top{height:100svh;min-height:620px;isolation:isolate;position:relative;overflow:hidden;color:#fffaf0}#top:before,#top:after{content:'';position:absolute;inset:0;z-index:-2;background:url(photos/hero.png) 68% center/cover;animation:drift 14s ease-in-out infinite alternate;transform-origin:70% 40%}#top:after{background:linear-gradient(#0c110b55,transparent 25%,transparent 65%,#07120575),linear-gradient(90deg,#06110960,transparent 70%);z-index:-1;animation:none}
+.copy{position:absolute;left:8%;top:51%;transform:translateY(-43%)}.tag,.bar,footer small{font:11px Arial;letter-spacing:2.5px;text-transform:uppercase}.tag{display:flex;align-items:center;gap:16px}.tag:before{content:'';width:42px;height:1px;background:currentColor}h1,h2,h3,p{margin:0;font-weight:400}h1{font:clamp(80px,min(10vw,16vh),172px)/.87 'Times New Roman';letter-spacing:-.055em;margin:26px 0}i{font-weight:400}.copy p{letter-spacing:.04em;line-height:1.8}.pill{display:inline-flex;align-items:center;gap:28px;border-radius:60px;background:#fff9eb;color:#292e20;padding:15px 26px;font-size:14px;margin-top:32px}.pill b{font:22px/1 Arial}.pill:hover{background:#ebdfc8}.bar{position:absolute;bottom:5%;width:90%;left:5%}.bar a{display:flex;align-items:center;gap:14px}.bar a:before{content:'';height:32px;border-left:1px solid}.toggle{border:1px solid #ffffff90;border-radius:45px;padding:11px 18px;font-size:13px}
+main{padding:110px 6%;max-width:1600px;margin:auto}.intro{text-align:center;padding-bottom:72px}.sun{font:44px Georgia;color:#ac703d}.intro h2,dialog h2{font:clamp(48px,6vw,105px)/1 'Times New Roman';letter-spacing:-.05em;margin:18px 0}.intro p,dialog p{color:#6a6053;line-height:1.85}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:70px 8%;align-items:start}.card{padding:0;text-align:left;position:relative}.card:nth-child(even){top:130px}.card:last-child{grid-column:1/-1;width:54%;margin:110px auto 0}.frame{display:block;overflow:hidden;position:relative;aspect-ratio:4/5;background:#dbd6cb}.frame img{width:100%;height:100%;object-fit:cover;animation:drift var(--time) ease-in-out infinite alternate;transform:scale(1.22)}.frame:after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 20%,#ffeac42b,transparent 70%);animation:light 9s ease-in-out infinite alternate;mix-blend-mode:screen}.row{margin-top:20px}.row b{font:clamp(32px,4vw,65px)/1.15 'Times New Roman';letter-spacing:-.04em}.row span{font-size:24px;transition:.35s}.card:hover .row span{transform:translate(4px,-4px)}.card p{margin-top:9px;color:#73634f}.card:nth-child(3) .frame{aspect-ratio:1}.card:nth-child(5) .frame{aspect-ratio:1.08}footer{padding:60px 6%;background:#182f27;color:#fff8e9}dialog{width:min(92%,520px);padding:42px;background:#fffaf2;color:inherit;border:0}dialog::backdrop{background:#101a13a8}dialog h2{font-size:52px}dialog h3{margin:20px 0 10px}dialog button{float:right;font-size:26px}dialog small{display:block;margin-top:26px;color:#795f42}
+@keyframes drift{from{transform:scale(var(--z,1.01)) translate(var(--x,0%),var(--y,0%))}to{transform:scale(var(--end,1.09)) translate(var(--dx,0%),var(--dy,0%))}}@keyframes light{from{transform:translateX(-85%)}to{transform:translateX(85%)}}
+.paused *,.paused *:before,.paused *:after{animation-play-state:paused!important}.paused{scroll-behavior:auto}
+@media(max-width:760px){header{height:76px}nav a:nth-child(2),.bar span,footer small{display:none}.logo{font-size:24px}.toggle{font-size:12px;padding:9px 12px}#top:before{background-position:76% center}#top:after{background:linear-gradient(#0006,transparent 25%,#06100626 40%,#081107ab 85%)}.copy{top:auto;bottom:14%;transform:none;left:6%}h1{font-size:clamp(65px,17vw,94px);margin:19px 0}.copy p{font-size:13px}.pill{margin-top:18px;padding:12px 20px}.tag{font-size:9px}.gallery{display:flex;flex-direction:column;gap:52px}.card,.card:last-child{width:100%;margin:0}.card:nth-child(even){top:0}.intro{padding-bottom:42px}.intro p{font-size:14px}main{padding:66px 6%}.card:nth-child(5) .frame{aspect-ratio:4/5}}
+
+#top:before{animation-duration:18s}
+.frame video{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.4s cubic-bezier(.2,.6,.2,1)}.card:hover video{transform:scale(1.035)}.frame:after{display:none}
+.reef{position:relative;height:82svh;min-height:420px;overflow:hidden;background:#0b4a63;color:#fffaf0}.reef video{width:100%;height:100%;object-fit:cover;display:block}
+.reef:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 55%,#03202c99)}.reef p{position:absolute;z-index:1;left:6%;bottom:9%;font:clamp(34px,4.6vw,76px)/1.05 'Times New Roman';letter-spacing:-.03em}
+.paused .frame video{transform:none}
+@media(max-width:760px){.reef{height:62svh}}
+</style>
+<section id="top"><header><nav><a href="#explore">체험 찾기</a><a href="#sea">스노클링</a></nav><a class="logo" href="#top">SĀRA<small>BALI</small></a><button class="toggle"></button></header>
+<div class="copy"><div class="tag">Bali · Indonesia</div><h1>Bali, <br><i>in Motion</i></h1><p>우붓의 숲에서 푸른 바다까지, 발리를 온몸으로.</p><a class="pill" href="#explore">액티비티 둘러보기 <b>↘</b></a></div><div class="bar"><a href="#explore">Scroll to explore</a><span>Ubud &nbsp; / &nbsp; Bali Swing</span></div></section>
+<main id="explore"><div class="intro"><div class="sun">☼</div><h2>Five ways to <i>feel Bali</i></h2><p>오늘은 어떤 발리를 만나고 싶으세요?</p></div><div class="gallery"></div></main><section class="reef"><video class="" muted loop playsinline preload="none" poster="videos/reef.jpg" src="videos/reef.mp4" style="object-position:35% 50%" aria-hidden="true"></video><p>Below the <i>surface</i></p></section>
+<footer><div class="logo">SĀRA<small>BALI</small></div><small>Island experiences · Bali</small><a href="#top">맨 위로 ↑</a></footer>
+<dialog><button aria-label="닫기">×</button><div class="tag">Bali experience</div><h2></h2><h3></h3><p></p><small>시안용 체험 소개 · 세부 일정과 가격은 미정입니다.</small></dialog>
+<script>const images={swing:'',sea:'',pool:'',yoga:'',temple:'photos/temple.png'};
+const data=[
+['swing','Bali Swing','우붓 정글 스윙','붉은 드레스 자락이 바람을 타고, 발아래로 계단식 논과 야자수가 펼쳐집니다. 해 질 무렵 숲 위를 가로지르는 순간을 사진으로 남겨보세요.',1.25,1.36,-2,-3,2,1,7],
+['sea','Snorkeling','산호초 스노클링','수면 아래로 고개를 기울이면 햇살이 산호초에 내려앉습니다. 형형색색의 열대어를 따라 천천히 헤엄쳐 보세요.',1.18,1.24,4,0,-4,2,9],
+['temple','Water Ritual','발리 사원 정화 의식','돌로 만든 수로를 타고 흐르는 물과 꽃 공양을 가까이에서 만납니다. 현지 예절을 배우고 차분히 의식에 참여하는 시간입니다.',1.31,1.46,0,-2,-1,2,11],
+['pool','Poolside Escape','풀사이드 데이 패스','파라솔 아래에서 한가롭게 책을 읽다가 더워지면 물속으로 들어가세요. 수영과 휴식을 내 리듬대로 즐기는 하루입니다.',1.12,1.18,0,-3,0,3,10],
+['yoga','Sunset Yoga','절벽 위 선셋 요가','해가 수평선에 닿는 시간, 바다를 마주 보고 매트 위에 앉습니다. 파도 소리에 맞춰 천천히 몸을 풀며 하루를 마무리하세요.',1.18,1.31,-2,1,2,3,13]]
+const modal=document.querySelector('dialog')
+data.forEach(([id,en,ko,desc,z,end,x,y,dx,dy,t],i)=>{
+ const card=document.createElement('button');card.className='card';card.id=id
+ card.innerHTML='<span class="frame" style="--z:'+z+';--end:'+end+';--x:'+x+'%;--y:'+y+'%;--dx:'+dx+'%;--dy:'+dy+'%;--time:'+t+'s"><img alt="" src="'+images[id]+'"></span><span class="row"><b>'+en+'</b><span>↗</span></span><p>0'+(i+1)+'　'+ko+'</p>'
+ card.onclick=()=>{modal.querySelector('h2').textContent=en;modal.querySelector('h3').textContent=ko;modal.querySelector('p').textContent=desc;modal.showModal()}
+ document.querySelector('.gallery').append(card)
+})
+modal.querySelector('button').onclick=()=>modal.close()
+const toggle=document.querySelector('.toggle')
+function pause(stop){document.documentElement.classList.toggle('paused',stop);toggle.textContent=stop?'▷  모션 재생':'Ⅱ  모션 정지'}
+pause(matchMedia('(prefers-reduced-motion: reduce)').matches)
+toggle.onclick=()=>pause(!document.documentElement.classList.contains('paused'))
+
+const clips={swing:['swing','38% 50%'],sea:['sea','48% 50%'],yoga:['yoga','33% 50%'],pool:['pool','33% 50%']}
+for(const [id,[name,pos]] of Object.entries(clips)){
+  const img=document.querySelector('#'+id+' img'),v=document.createElement('video')
+  v.muted=v.loop=v.playsInline=true;v.preload='none';v.poster='videos/'+name+'.jpg';v.src='videos/'+name+'.mp4';v.style.objectPosition=pos
+  img.replaceWith(v)
+}
+const seen=new Set()
+function sync(){
+  const stop=document.documentElement.classList.contains('paused')||modal.open
+  for(const v of document.querySelectorAll('video')) (!stop&&seen.has(v))?v.play().catch(()=>{}):v.pause()
+}
+const io=new IntersectionObserver(es=>{for(const e of es)e.isIntersecting?seen.add(e.target):seen.delete(e.target);sync()},{threshold:.1})
+document.querySelectorAll('video').forEach(v=>io.observe(v))
+new MutationObserver(sync).observe(document.documentElement,{attributeFilter:['class']})
+new MutationObserver(sync).observe(modal,{attributeFilter:['open']})
+</script></html>
