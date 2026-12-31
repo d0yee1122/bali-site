@@ -13,6 +13,7 @@ main{padding:110px 6%;max-width:1600px;margin:auto}.intro{text-align:center;padd
 .reef{position:relative;height:82svh;min-height:420px;overflow:hidden;background:#0b4a63;color:#fffaf0}.reef video{width:100%;height:100%;object-fit:cover;display:block}
 .reef:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 55%,#03202c99)}.reef p{position:absolute;z-index:1;left:6%;bottom:9%;font:clamp(34px,4.6vw,76px)/1.05 'Times New Roman';letter-spacing:-.03em}
 .paused .frame video{transform:none}
+.card#sea .frame{aspect-ratio:16/9}.card#sea:hover video{transform:none}
 @media(max-width:760px){.reef{height:62svh}}
 </style>
 <section id="top"><header><nav><a href="#explore">체험 찾기</a><a href="#sea">스노클링</a></nav><a class="logo" href="#top">WARA<small>BALI</small></a><button class="toggle"></button></header>
@@ -22,7 +23,7 @@ main{padding:110px 6%;max-width:1600px;margin:auto}.intro{text-align:center;padd
 <dialog><button aria-label="닫기">×</button><div class="tag">Bali experience</div><h2></h2><h3></h3><p></p><small>시안용 체험 소개 · 세부 일정과 가격은 미정입니다.</small></dialog>
 <script>const images={swing:'',sea:'',pool:'',yoga:'',temple:'photos/temple.png'};
 const data=[
-['swing','Bali Swing','우붓 정글 스윙','드레스 자락이 바람을 타고, 발아래로 계단식 논과 야자수가 펼쳐집니다. 해 질 무렵 숲 위를 가로지르는 순간을 사진으로 남겨보세요.',1.25,1.36,-2,-3,2,1,7],
+['swing','Bali Swing','우붓 정글 스윙','붉은 드레스 자락이 바람을 타고, 발아래로 계단식 논과 야자수가 펼쳐집니다. 해 질 무렵 숲 위를 가로지르는 순간을 사진으로 남겨보세요.',1.25,1.36,-2,-3,2,1,7],
 ['sea','Snorkeling','산호초 스노클링','수면 아래로 고개를 기울이면 햇살이 산호초에 내려앉습니다. 형형색색의 열대어를 따라 천천히 헤엄쳐 보세요.',1.18,1.24,4,0,-4,2,9],
 ['temple','Water Ritual','발리 사원 정화 의식','돌로 만든 수로를 타고 흐르는 물과 꽃 공양을 가까이에서 만납니다. 현지 예절을 배우고 차분히 의식에 참여하는 시간입니다.',1.31,1.46,0,-2,-1,2,11],
 ['pool','Poolside Escape','풀사이드 데이 패스','파라솔 아래에서 한가롭게 책을 읽다가 더워지면 물속으로 들어가세요. 수영과 휴식을 내 리듬대로 즐기는 하루입니다.',1.12,1.18,0,-3,0,3,10],
@@ -40,7 +41,7 @@ function pause(stop){document.documentElement.classList.toggle('paused',stop);to
 pause(matchMedia('(prefers-reduced-motion: reduce)').matches)
 toggle.onclick=()=>pause(!document.documentElement.classList.contains('paused'))
 
-const clips={swing:['bali-swing','50% 50%'],sea:['sea','48% 50%'],yoga:['yoga','33% 50%'],pool:['pool','33% 50%']}
+const clips={swing:['bali-swing-red','50% 50%'],sea:['turtle','50% 50%'],yoga:['yoga','33% 50%'],pool:['pool','33% 50%']}
 for(const [id,[name,pos]] of Object.entries(clips)){
   const img=document.querySelector('#'+id+' img'),v=document.createElement('video')
   v.muted=v.loop=v.playsInline=true;v.preload='none';v.poster='videos/'+name+'.jpg';v.src='videos/'+name+'.mp4';v.style.objectPosition=pos
